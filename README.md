@@ -1,0 +1,1 @@
+# Qalculate_5.13.0_manual_zh-CN
